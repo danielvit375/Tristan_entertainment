@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Produktionen | Frederichs &amp; Späh Entertainment</title>
+<meta name="description" content="Alle Produktionen von Frederichs &amp; Späh Entertainment, sortiert nach Kategorie.">
+<meta name="theme-color" content="#0e0b12">
+<link rel="stylesheet" href="assets/css/style.css?v=11">
+</head>
+<body>
+
+<a class="skip" href="#liste">Zum Inhalt</a>
+
+<header class="nav is-solid">
+  <a class="wordmark" href="index.html">
+    <img src="assets/img/logo-white-440.webp" alt="Frederichs &amp; Späh Entertainment" width="440" height="181">
+  </a>
+  <nav class="nav__links" aria-label="Hauptnavigation">
+    <a href="index.html#ueber">Über uns</a>
+    <a href="produktionen.html" aria-current="page">Produktionen</a>
+    <a href="index.html#kontakt" class="nav__cta">Kontakt</a>
+  </nav>
+</header>
+
+<main class="page">
+  <div class="wrap">
+    <h1 class="page__title reveal">Produktionen</h1>
+
+    <!-- Kategorie-Filter, ausgeblendet solange es nur einen Film gibt. Zum Einschalten diese Zeile wieder einfügen:
+    <div class="filters reveal" data-filters role="group" aria-label="Nach Kategorie filtern"></div>
+    Die Buttons baut script.js dann automatisch aus den data-category der Karten. -->
+
+    <!-- Neue Produktion: eine <li> kopieren, data-category setzen (z. B. Kino, Serie, Kurzfilm, Dokumentarfilm). -->
+    <ul class="prod-grid" id="liste" data-prod-grid>
+      <li class="prod-card reveal" data-category="Kino">
+        <a href="unter-erfolg.html">
+          <figure class="prod-card__img">
+            <img src="assets/img/still-17-1800.webp" srcset="assets/img/still-17-900.webp 900w, assets/img/still-17-1800.webp 1800w" sizes="(min-width: 900px) 46vw, 100vw" alt="Zwei Spieler in der Turnhalle, einer ballt jubelnd die Faust" width="1800" height="763" decoding="async">
+          </figure>
+          <p class="prod-card__meta">Kino <span aria-hidden="true">/</span> 2026 <span aria-hidden="true">/</span> In&nbsp;Postproduktion</p>
+          <h2 class="prod-card__title">Unter Erfolg</h2>
+        </a>
+      </li>
+    </ul>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <img class="footer__mark" src="assets/img/logo-white-1372.webp" alt="" width="1372" height="563" loading="lazy" decoding="async">
+    <div class="footer__row">
+      <span>&copy; 2026 Frederichs &amp; Späh Entertainment</span>
+      <nav aria-label="Rechtliches">
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/script.js?v=9" defer></script>
+</body>
+</html>
